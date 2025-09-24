@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Maths Terminale S - Exercices</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(to bottom, #e0f7fa, #e6f0ff);
+      margin: 0;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0077b6, #0096c7);
+      color: white;
+      text-align: center;
+      padding: 2em 1em;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 0.5em;
+      font-size: 1.2em;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 2em auto;
+      padding: 0 1em;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    }
+
+    .card a {
+      display: block;
+      text-decoration: none;
+      color: #0077b6;
+      font-size: 1.2em;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .card a:hover {
+      color: #023e8a;
+    }
+
+    /* Style actif quand on clique */
+    .card.active {
+      background: #0096c7;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    .card.active a {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mathématiques - Terminale S</h1>
+    <p>Choisissez un chapitre pour commencer vos exercices</p>
+  </header>
+
+  <main>
+    <div class="card"><a href="chap1.html">Chapitre 1 : Suites numériques</a></div>
+    <div class="card"><a href="chap2.html">Chapitre 2 : Dérivées</a></div>
+    <div class="card"><a href="chap3.html">Chapitre 3 : Probabilités</a></div>
+    <div class="card"><a href="chap4.html">Chapitre 4 : Intégrales</a></div>
+    <div class="card"><a href="chap5.html">Chapitre 5 : Géométrie dans l’espace</a></div>
+    <div class="card"><a href="chap6.html">Chapitre 6 : Nombres complexes</a></div>
+    <div class="card"><a href="chap7.html">Chapitre 7 : Équations différentielles</a></div>
+    <div class="card"><a href="chap8.html">Chapitre 8 : Fonctions logarithmes</a></div>
+    <div class="card"><a href="chap9.html">Chapitre 9 : Fonctions exponentielles</a></div>
+    <div class="card"><a href="chap10.html">Chapitre 10 : Trigonométrie</a></div>
+    <div class="card"><a href="chap11.html">Chapitre 11 : Suites et séries</a></div>
+    <div class="card"><a href="chap12.html">Chapitre 12 : Statistiques</a></div>
+  </main>
+
+  <script>
+    // Rendre la carte cliquée active
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', function() {
+        document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
